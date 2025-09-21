@@ -1,0 +1,62 @@
+@use '../utils/' as u;
+
+.phone {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-block-start: 200px;
+    margin-block-end: 260px;
+
+    @include u.breakpoint-down(xsmall) {
+        align-items: center;
+
+        margin-block-start: 110px;
+        margin-block-end: 0px;
+        background-color: var(--main-content-bg);
+        max-height: 380px;
+    }
+
+    &__phone-image {
+        width: clamp(
+            13rem,
+            10.711267605633804rem + 9.765258215962442vw,
+            19.5rem
+        );
+        height: auto;
+        position: absolute;
+        top: -110px;
+
+        @include u.breakpoint(xsmall) {
+            top: -114px;
+            left: 86.9px;
+        }
+
+        @include u.breakpoint(medium) {
+            left: 300px;
+        }
+    }
+
+    &__wrapper {
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+
+        @include u.breakpoint-down(medium) {
+            align-items: center;
+        }
+
+        @include u.breakpoint(medium) {
+            align-items: center;
+        }
+
+        @include u.breakpoint(xsmall) {
+            background-color: var(--main-content-bg);
+            border-radius: 12px;
+        }
+    }
+
+    &__bg-pattern2 {
+        width: 312px;
+        height: 468px;
+    }
+}

@@ -1,0 +1,15 @@
+@use '../utils/' as u;
+
+.header {
+    padding-block-start: 64px;
+    padding-block-end: 64px;
+
+    @include u.breakpoint(medium) {
+        padding-block-end: 128px;
+    }
+
+    &__logo {
+        width: 144px;
+        height: 32px;
+    }
+}

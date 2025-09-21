@@ -1,0 +1,21 @@
+@use '../utils/' as u;
+
+.body {
+    &__bg-pattern1 {
+        width: clamp(
+            16.66875rem,
+            15.671830985915491rem + 4.253521126760564vw,
+            19.5rem
+        );
+        height: clamp(
+            25rem,
+            23.503521126760564rem + 6.384976525821597vw,
+            29.25rem
+        );
+        float: right;
+
+        @include u.breakpoint-down(medium) {
+            display: none;
+        }
+    }
+}

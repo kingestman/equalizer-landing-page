@@ -1,0 +1,74 @@
+@use '../utils' as u;
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'IBM Plex Sans', serif;
+    background-color: var(--main-background-color);
+    color: var(--text-color);
+}
+
+input,
+button {
+    font-family: 'IBM Plex Sans', serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    padding: 0;
+    margin: 0;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+figure,
+blockquote {
+    margin: 0;
+}
+
+header ul,
+footer ul {
+    margin: 0;
+    padding: 0;
+
+    li {
+        list-style-type: none;
+    }
+}
+
+.visually-hidden {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+
+    &:focus {
+        left: 0;
+        width: auto;
+        height: auto;
+        background-color: #fff;
+        padding: 0.5rem;
+        border: 1px solid;
+    }
+}

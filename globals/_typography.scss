@@ -1,0 +1,48 @@
+@use '../utils/' as u;
+
+h1 {
+    font-size: 2.5rem;
+    font-size: clamp(
+        2.5rem,
+        1.443661971830986rem + 4.507042253521126vw,
+        5.5rem
+    );
+    line-height: -1px;
+    line-height: 100%;
+    margin-block-end: 40px;
+}
+
+h2 {
+    font-size: u.rem(40);
+    line-height: 110%;
+    margin-block-end: 24px;
+    padding-block-start: 48px;
+
+    @include u.breakpoint(medium) {
+        padding-block-start: 56px;
+    }
+}
+
+p {
+    font-size: 1rem;
+    font-size: clamp(
+        1rem,
+        0.9119718309859155rem + 0.3755868544600939vw,
+        1.25rem
+    );
+    line-height: 150%;
+}
+
+p.price {
+    font-weight: bold;
+    font-size: u.rem(64);
+    line-height: 110%;
+}
+
+p.month {
+    font-size: u.rem(20);
+}
+
+p.footerp {
+    font-size: 1rem;
+}

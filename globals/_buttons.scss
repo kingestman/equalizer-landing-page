@@ -1,0 +1,74 @@
+@use '../utils/' as u;
+
+.button-dark {
+    font-size: u.rem(18);
+    font-weight: bold;
+    line-height: 180%;
+    font-family: 'IBM Plex Sans', serif;
+    background-color: var(--button-dark-bg);
+    color: hsl(20, 33%, 98%);
+    border-radius: 12px;
+    border: none;
+    padding: 16px 32px;
+    width: 100%;
+    margin-block-end: 16px;
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--button-dark-bg-hover);
+        color: #191826;
+    }
+
+    &::before {
+        content: '';
+        background-image: url('/assets/icon-apple.svg');
+        width: 17px;
+        height: 20px;
+        display: inline-block;
+        position: relative;
+        left: -6px;
+        top: 2px;
+    }
+
+    &:hover::before {
+        fill: hsl(0, 0%, 0%);
+    }
+}
+
+.button-light {
+    font-size: u.rem(18);
+    font-weight: bold;
+    line-height: 180%;
+    font-family: 'IBM Plex Sans', serif;
+    background-color: var(--button-light-bg);
+    color: hsl(244, 23%, 12%);
+    border-radius: 12px;
+    border: none;
+    padding: 16px 32px;
+    width: 100%;
+    margin-block-end: 111px;
+    cursor: pointer;
+
+    @include u.breakpoint(xsmall) {
+        margin-block-end: 48px;
+    }
+
+    @include u.breakpoint(medium) {
+        margin-block-end: 56px;
+    }
+
+    &:hover {
+        background-color: var(--button-light-bg-hover);
+    }
+
+    &::before {
+        content: '';
+        background-image: url('/assets/icon-android.svg');
+        width: 17px;
+        height: 20px;
+        display: inline-block;
+        position: relative;
+        left: -6px;
+        top: 3px;
+    }
+}

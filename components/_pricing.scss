@@ -1,0 +1,26 @@
+@use '../utils/' as u;
+
+.pricing {
+    background-color: var(--pricing-bg);
+
+    @include u.breakpoint(xsmall) {
+        max-width: u.rem(356);
+        border-radius: 16px;
+        position: absolute;
+        right: 88px;
+        top: 800px;
+    }
+
+    @include u.breakpoint(medium) {
+        max-width: u.rem(512);
+        right: 250px;
+    }
+
+    &__price-month {
+        margin-block-start: 40px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-block-end: 48px;
+    }
+}

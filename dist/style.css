@@ -1,0 +1,333 @@
+.wrapper {
+  width: min(100% - 2.5rem, 70rem);
+  margin-inline: auto;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "IBM Plex Sans", serif;
+  background-color: var(--main-background-color);
+  color: var(--text-color);
+}
+
+input,
+button {
+  font-family: "IBM Plex Sans", serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figure,
+blockquote {
+  margin: 0;
+}
+
+header ul,
+footer ul {
+  margin: 0;
+  padding: 0;
+}
+header ul li,
+footer ul li {
+  list-style-type: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.visually-hidden:focus {
+  left: 0;
+  width: auto;
+  height: auto;
+  background-color: #fff;
+  padding: 0.5rem;
+  border: 1px solid;
+}
+
+:root {
+  --text-color: hsl(244, 23%, 12%);
+  --main-background-color: hsl(20, 33%, 98%);
+  --pricing-bg: hsl(12, 94%, 65%);
+  --main-content-bg: hsl(244, 23%, 12%);
+  --button-dark-bg: hsl(244, 23%, 12%);
+  --button-dark-bg-hover: hsl(177, 68%, 64%);
+  --button-light-bg: hsl(20, 33%, 98%);
+  --button-light-bg-hover: hsl(33, 100%, 70%);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-size: clamp(2.5rem, 1.4436619718rem + 4.5070422535vw, 5.5rem);
+  line-height: -1px;
+  line-height: 100%;
+  margin-block-end: 40px;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 110%;
+  margin-block-end: 24px;
+  padding-block-start: 48px;
+}
+@media (min-width: 48em) {
+  h2 {
+    padding-block-start: 56px;
+  }
+}
+
+p {
+  font-size: 1rem;
+  font-size: clamp(1rem, 0.911971831rem + 0.3755868545vw, 1.25rem);
+  line-height: 150%;
+}
+
+p.price {
+  font-weight: bold;
+  font-size: 4rem;
+  line-height: 110%;
+}
+
+p.month {
+  font-size: 1.25rem;
+}
+
+p.footerp {
+  font-size: 1rem;
+}
+
+.button-dark {
+  font-size: 1.125rem;
+  font-weight: bold;
+  line-height: 180%;
+  font-family: "IBM Plex Sans", serif;
+  background-color: var(--button-dark-bg);
+  color: hsl(20, 33%, 98%);
+  border-radius: 12px;
+  border: none;
+  padding: 16px 32px;
+  width: 100%;
+  margin-block-end: 16px;
+  cursor: pointer;
+}
+.button-dark:hover {
+  background-color: var(--button-dark-bg-hover);
+  color: #191826;
+}
+.button-dark::before {
+  content: "";
+  background-image: url("/assets/icon-apple.svg");
+  width: 17px;
+  height: 20px;
+  display: inline-block;
+  position: relative;
+  left: -6px;
+  top: 2px;
+}
+.button-dark:hover::before {
+  fill: hsl(0, 0%, 0%);
+}
+
+.button-light {
+  font-size: 1.125rem;
+  font-weight: bold;
+  line-height: 180%;
+  font-family: "IBM Plex Sans", serif;
+  background-color: var(--button-light-bg);
+  color: hsl(244, 23%, 12%);
+  border-radius: 12px;
+  border: none;
+  padding: 16px 32px;
+  width: 100%;
+  margin-block-end: 111px;
+  cursor: pointer;
+}
+@media (min-width: 37.5em) {
+  .button-light {
+    margin-block-end: 48px;
+  }
+}
+@media (min-width: 48em) {
+  .button-light {
+    margin-block-end: 56px;
+  }
+}
+.button-light:hover {
+  background-color: var(--button-light-bg-hover);
+}
+.button-light::before {
+  content: "";
+  background-image: url("/assets/icon-android.svg");
+  width: 17px;
+  height: 20px;
+  display: inline-block;
+  position: relative;
+  left: -6px;
+  top: 3px;
+}
+
+.header {
+  padding-block-start: 64px;
+  padding-block-end: 64px;
+}
+@media (min-width: 48em) {
+  .header {
+    padding-block-end: 128px;
+  }
+}
+.header__logo {
+  width: 144px;
+  height: 32px;
+}
+
+.body__bg-pattern1 {
+  width: clamp(16.66875rem, 15.6718309859rem + 4.2535211268vw, 19.5rem);
+  height: clamp(25rem, 23.5035211268rem + 6.3849765258vw, 29.25rem);
+  float: right;
+}
+@media (max-width: 47.99875em) {
+  .body__bg-pattern1 {
+    display: none;
+  }
+}
+
+.phone {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-block-start: 200px;
+  margin-block-end: 260px;
+}
+@media (max-width: 37.49875em) {
+  .phone {
+    align-items: center;
+    margin-block-start: 110px;
+    margin-block-end: 0px;
+    background-color: var(--main-content-bg);
+    max-height: 380px;
+  }
+}
+.phone__phone-image {
+  width: clamp(13rem, 10.7112676056rem + 9.765258216vw, 19.5rem);
+  height: auto;
+  position: absolute;
+  top: -110px;
+}
+@media (min-width: 37.5em) {
+  .phone__phone-image {
+    top: -114px;
+    left: 86.9px;
+  }
+}
+@media (min-width: 48em) {
+  .phone__phone-image {
+    left: 300px;
+  }
+}
+.phone__wrapper {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 47.99875em) {
+  .phone__wrapper {
+    align-items: center;
+  }
+}
+@media (min-width: 48em) {
+  .phone__wrapper {
+    align-items: center;
+  }
+}
+@media (min-width: 37.5em) {
+  .phone__wrapper {
+    background-color: var(--main-content-bg);
+    border-radius: 12px;
+  }
+}
+.phone__bg-pattern2 {
+  width: 312px;
+  height: 468px;
+}
+
+.pricing {
+  background-color: var(--pricing-bg);
+}
+@media (min-width: 37.5em) {
+  .pricing {
+    max-width: 22.25rem;
+    border-radius: 16px;
+    position: absolute;
+    right: 88px;
+    top: 800px;
+  }
+}
+@media (min-width: 48em) {
+  .pricing {
+    max-width: 32rem;
+    right: 250px;
+  }
+}
+.pricing__price-month {
+  margin-block-start: 40px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-block-end: 48px;
+}
+
+.footer {
+  margin-block-start: 64px;
+  margin-block-end: 80px;
+}
+.footer__wrapper {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1fr;
+}
+.footer__logo {
+  width: 144px;
+  height: 32px;
+}
+.footer__mailLink {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+}
+.footer__links {
+  display: flex;
+  gap: 32px;
+}
+.footer__facebook, .footer__instagram, .footer__twitter {
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
